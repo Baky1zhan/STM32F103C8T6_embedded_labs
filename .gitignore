@@ -1,0 +1,26 @@
+# Build output
+Debug/
+Release/
+build/
+
+# STM32 HAL / CMSIS
+Drivers/
+
+# Eclipse / STM32CubeIDE
+.settings/
+*.launch
+
+# Toolchain output
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.su
+*.cyclo
+
+# OS junk
+.DS_Store
+Thumbs.db
